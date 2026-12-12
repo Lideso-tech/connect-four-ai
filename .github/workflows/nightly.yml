@@ -1,0 +1,38 @@
+name: Nightly training
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    env:
+      SDL_VIDEODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[torch,plot]"
+      - name: Short AlphaZero run (continues the lineage)
+        run: connect-four train alphazero --resume --generations 1 --games 20
+      - name: Tournament and Elo chart
+        run: |
+          connect-four tournament --games 2 --update-elo \
+            --agents random,minimax:easy,minimax:medium,minimax:hard,numpy_mlp,torch_cnn,alphazero:medium,alphazero:hard
+          connect-four elo --plot docs/images/elo.png
+          connect-four plots
+      - name: Commit updated charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/images/elo.png docs/images/training_alphazero.png models/elo.json
+          git diff --cached --quiet || git commit -m "Nightly: update Elo chart"
+          git push

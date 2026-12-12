@@ -1,0 +1,193 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+hey there,greeting
+hi bot,greeting
+good morning,greeting
+good evening,greeting
+howdy,greeting
+yo,greeting
+sup,greeting
+hello computer,greeting
+greetings,greeting
+hiya,greeting
+hello again,greeting
+hey ai,greeting
+whats up,greeting
+how are you,greeting
+nice to meet you,greeting
+i am back,greeting
+lets play,greeting
+good afternoon,greeting
+hello machine,greeting
+hi there friend,greeting
+heya,greeting
+i am the best,bragging
+i will win anyway,bragging
+you have no chance,bragging
+that was too easy,bragging
+i will destroy you,bragging
+i am way better than you,bragging
+i got you now,bragging
+i am a pro,bragging
+i have played for years,bragging
+easy win for me,bragging
+i am unbeatable,bragging
+watch and learn,bragging
+you will lose against me,bragging
+i see through you,bragging
+this game is mine,bragging
+too easy,bragging
+i am a genius,bragging
+i know all the tricks,bragging
+easy,bragging
+i will crush you,bragging
+next move and you are done,bragging
+i am the champion,bragging
+no chance for you,bragging
+i win every game,bragging
+get ready to lose,bragging
+that is unfair,complaining
+come on,complaining
+that was luck,complaining
+you are cheating,complaining
+no way,complaining
+i misclicked,complaining
+not again,complaining
+this is too hard,complaining
+why do i always lose,complaining
+ugh,complaining
+annoying,complaining
+you are too strong,complaining
+that was just bad luck,complaining
+stupid column,complaining
+that does not count,complaining
+i want a redo,complaining
+so unfair,complaining
+i did not see that,complaining
+you are just lucky,complaining
+i give up,complaining
+lost again,complaining
+wrong move ugh,complaining
+this is rigged,complaining
+you are dumb,insulting
+stupid bot,insulting
+you are bad,insulting
+what garbage,insulting
+you cant do anything,insulting
+dumb computer,insulting
+you are annoying,insulting
+shut up,insulting
+you are boring,insulting
+lame ai,insulting
+you are a toaster,insulting
+trash ai,insulting
+you are useless,insulting
+you play like a beginner,insulting
+your code is bad,insulting
+you are embarrassing,insulting
+go away,insulting
+tin can,insulting
+you calculator,insulting
+you are broken,insulting
+cheap ai,insulting
+you have no clue,insulting
+you are a joke,insulting
+how do you work,asking
+are you a neural network,asking
+who programmed you,asking
+what is the best move,asking
+which column should i take,asking
+can you help me,asking
+how good are you,asking
+how did you learn,asking
+what are you thinking,asking
+who is winning,asking
+whats the score,asking
+do you have a tip,asking
+are you perfect,asking
+can you lose,asking
+how old are you,asking
+what is your strategy,asking
+why did you play that,asking
+how many games have you played,asking
+do you use chatgpt,asking
+are you smart,asking
+what is alphazero,asking
+how strong is this level,asking
+should i play the middle,asking
+what is a bitboard,asking
+how do you calculate,asking
+well played,compliment
+not bad,compliment
+you are good,compliment
+respect,compliment
+strong move,compliment
+wow you are really good,compliment
+cool game,compliment
+that was clever,compliment
+you play great,compliment
+impressive,compliment
+great move,compliment
+nicely done,compliment
+you are pretty smart,compliment
+good job bot,compliment
+i like you,compliment
+you are funny,compliment
+nice move,compliment
+gg,compliment
+good game,compliment
+that was strong,compliment
+you got skills,compliment
+haha,laughing
+hahaha,laughing
+lol,laughing
+xd,laughing
+hehe,laughing
+funny,laughing
+that is hilarious,laughing
+i am dying of laughter,laughing
+rofl,laughing
+lmao,laughing
+haha good one,laughing
+you are weird,laughing
+haha no,laughing
+too funny,laughing
+😂,laughing
+lol nice,laughing
+bye,goodbye
+ciao,goodbye
+see you,goodbye
+i am leaving,goodbye
+goodbye,goodbye
+see you later,goodbye
+i have to go,goodbye
+good night,goodbye
+see you tomorrow,goodbye
+i quit,goodbye
+enough for today,goodbye
+i am out,goodbye
+take care,goodbye
+later,goodbye
+cya,goodbye
+i like pizza,other
+the weather is nice,other
+what is for dinner,other
+i am hungry,other
+my dog is called max,other
+football is great,other
+tomorrow is monday,other
+i am listening to music,other
+blue is my favorite color,other
+banana,other
+asdf,other
+i am tired,other
+do you know minecraft,other
+today is a good day,other
+i drink coffee,other
+this is a sentence,other
+what time is it,other
+rain,other
+i have homework,other
+cats are cute,other

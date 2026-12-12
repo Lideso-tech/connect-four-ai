@@ -1,0 +1,24 @@
+[
+  {
+    "name": "alphazero",
+    "file": "alphazero.onnx",
+    "outputs": [
+      "policy",
+      "value"
+    ]
+  },
+  {
+    "name": "torch_cnn",
+    "file": "torch_cnn.onnx",
+    "outputs": [
+      "values"
+    ]
+  },
+  {
+    "name": "torch_mlp",
+    "file": "torch_mlp.onnx",
+    "outputs": [
+      "values"
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect Four AI</title>
+  <meta name="description" content="Play Connect Four against self-trained AIs running in your browser.">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js" defer></script>
+  <script src="js/game.js" defer></script>
+  <script src="js/minimax.js" defer></script>
+  <script src="js/neural.js" defer></script>
+  <script src="js/leaderboard.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Connect Four <span>AI</span></h1>
+    <p class="tagline">Self-trained AIs: minimax, a CNN and an AlphaZero-style network, all running in your browser.</p>
+  </header>
+  <main>
+    <section class="play">
+      <div class="controls">
+        <label>Opponent
+          <select id="opponent">
+            <option value="minimax">Minimax (alpha-beta)</option>
+            <option value="alphazero">AlphaZero (ONNX + MCTS)</option>
+            <option value="torch_cnn">CNN (ONNX)</option>
+          </select>
+        </label>
+        <label>Level
+          <select id="level">
+            <option value="easy">easy</option>
+            <option value="medium" selected>medium</option>
+            <option value="hard">hard</option>
+            <option value="impossible">impossible</option>
+          </select>
+        </label>
+        <label>You play
+          <select id="side">
+            <option value="1">first (purple)</option>
+            <option value="2">second (blue)</option>
+          </select>
+        </label>
+        <button id="new-game">New game</button>
+        <button id="undo" class="secondary">Undo</button>
+        <label class="toggle"><input type="checkbox" id="show-thoughts" checked> thoughts</label>
+      </div>
+      <div class="arena">
+        <div class="evalbar" aria-label="evaluation bar"><div id="eval-fill"></div><span id="eval-text">0.0</span></div>
+        <div>
+          <div id="board" class="board" role="grid" aria-label="Connect Four board"></div>
+          <div id="thoughts" class="thoughts"></div>
+        </div>
+      </div>
+      <p id="status" class="status">Loading...</p>
+      <p id="taunt" class="taunt"></p>
+    </section>
+    <aside class="side">
+      <section class="card">
+        <h2>Leaderboard</h2>
+        <p id="leaderboard-mode" class="muted"></p>
+        <ol id="leaderboard"></ol>
+        <form id="submit-form" hidden>
+          <input id="player-name" maxlength="20" placeholder="your name" pattern="[A-Za-z0-9 _\-]{1,20}" required>
+          <button type="submit">Submit game</button>
+        </form>
+        <p id="submit-status" class="muted"></p>
+      </section>
+      <section class="card">
+        <h2>How it works</h2>
+        <ul class="muted">
+          <li>Minimax: alpha-beta search with a window heuristic, depth by level.</li>
+          <li>CNN: trained on solver-labelled positions, exported to ONNX.</li>
+          <li>AlphaZero: policy/value network from self-play, guided by MCTS.</li>
+          <li>Server leaderboard replays every move to block cheating.</li>
+        </ul>
+        <p><a href="https://github.com/Lideso-tech/connect-four-ai">Source on GitHub</a></p>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

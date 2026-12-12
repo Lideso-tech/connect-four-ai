@@ -1,0 +1,202 @@
+text,intent
+hallo,greeting
+hallo du,greeting
+hi,greeting
+hey,greeting
+hey ki,greeting
+moin,greeting
+moin moin,greeting
+servus,greeting
+guten tag,greeting
+guten abend,greeting
+guten morgen,greeting
+na du,greeting
+grüß dich,greeting
+hallo computer,greeting
+hi bot,greeting
+hallöchen,greeting
+huhu,greeting
+na wie gehts,greeting
+hallo zusammen,greeting
+tag auch,greeting
+yo,greeting
+hey na,greeting
+hallo maschine,greeting
+schönen tag,greeting
+ich bin wieder da,greeting
+lass uns spielen,greeting
+ich bin der beste,bragging
+ich gewinne sowieso,bragging
+du hast keine chance,bragging
+das war zu einfach,bragging
+ich mach dich fertig,bragging
+ich bin viel besser als du,bragging
+gleich hab ich dich,bragging
+ich bin ein profi,bragging
+ich spiele seit jahren,bragging
+leichter sieg für mich,bragging
+ich bin unbesiegbar,bragging
+schau zu und lerne,bragging
+gegen mich verlierst du,bragging
+ich hab dich durchschaut,bragging
+das spiel gehört mir,bragging
+zu leicht,bragging
+ich bin ein genie,bragging
+das ist mein spiel,bragging
+ich kenne alle tricks,bragging
+easy,bragging
+ich zerstöre dich,bragging
+nächster zug und du bist weg,bragging
+ich bin der champion,bragging
+keine chance für dich,bragging
+ich gewinne jedes spiel,bragging
+das ist unfair,complaining
+so ein mist,complaining
+das war glück,complaining
+du schummelst,complaining
+das gibts doch nicht,complaining
+ich hab mich verklickt,complaining
+nicht schon wieder,complaining
+das ist zu schwer,complaining
+warum verliere ich immer,complaining
+menno,complaining
+ärgerlich,complaining
+du bist zu stark,complaining
+das war doch nur pech,complaining
+blöde spalte,complaining
+das zählt nicht,complaining
+ich will nochmal,complaining
+voll unfair,complaining
+das hab ich nicht gesehen,complaining
+du hast nur glück,complaining
+ich hab keine lust mehr,complaining
+mann ey,complaining
+schon wieder verloren,complaining
+das war knapp daneben,complaining
+mist falscher zug,complaining
+du bist dumm,insulting
+blöder bot,insulting
+du bist schlecht,insulting
+was für ein müll,insulting
+du kannst gar nichts,insulting
+dummer computer,insulting
+du nervst,insulting
+halt die klappe,insulting
+du bist langweilig,insulting
+lahme ki,insulting
+du bist ein toaster,insulting
+schrott ki,insulting
+du bist nutzlos,insulting
+du spielst wie ein anfänger,insulting
+dein code ist mies,insulting
+du bist peinlich,insulting
+geh weg,insulting
+du bist nervig,insulting
+blechkiste,insulting
+du rechenschieber,insulting
+du bist kaputt,insulting
+billige ki,insulting
+du hast keine ahnung,insulting
+du bist ein witz,insulting
+wie funktionierst du,asking
+bist du ein neuronales netz,asking
+wer hat dich programmiert,asking
+was ist der beste zug,asking
+welche spalte soll ich nehmen,asking
+kannst du mir helfen,asking
+wie gut bist du,asking
+wie hast du gelernt,asking
+was denkst du gerade,asking
+wer gewinnt,asking
+wie stehts,asking
+hast du einen tipp,asking
+bist du perfekt,asking
+kannst du verlieren,asking
+wie alt bist du,asking
+was ist deine strategie,asking
+warum hast du das gespielt,asking
+wie viele spiele hast du gespielt,asking
+benutzt du chatgpt,asking
+bist du schlau,asking
+was ist alphazero,asking
+wie stark ist das level,asking
+soll ich in die mitte,asking
+was ist ein bitboard,asking
+wie rechnest du,asking
+gut gespielt,compliment
+nicht schlecht,compliment
+du bist gut,compliment
+respekt,compliment
+starker zug,compliment
+wow du bist echt gut,compliment
+cooles spiel,compliment
+das war clever,compliment
+du spielst toll,compliment
+beeindruckend,compliment
+klasse zug,compliment
+super gemacht,compliment
+du bist ziemlich schlau,compliment
+gut gemacht bot,compliment
+ich mag dich,compliment
+du bist lustig,compliment
+schöner zug,compliment
+gg,compliment
+gutes spiel,compliment
+das war stark,compliment
+du hast es drauf,compliment
+toll gespielt,compliment
+haha,laughing
+hahaha,laughing
+lol,laughing
+xd,laughing
+hihi,laughing
+hehe,laughing
+lustig,laughing
+das ist witzig,laughing
+ich lach mich tot,laughing
+rofl,laughing
+haha guter witz,laughing
+du bist komisch,laughing
+lmao,laughing
+haha nein,laughing
+köstlich,laughing
+ich kann nicht mehr vor lachen,laughing
+😂,laughing
+herrlich,laughing
+tschüss,goodbye
+ciao,goodbye
+bis dann,goodbye
+ich geh jetzt,goodbye
+bye,goodbye
+auf wiedersehen,goodbye
+bis später,goodbye
+ich muss los,goodbye
+gute nacht,goodbye
+bis morgen,goodbye
+tschau,goodbye
+ich hör auf,goodbye
+genug für heute,goodbye
+ich bin weg,goodbye
+man sieht sich,goodbye
+mach's gut,goodbye
+servus bis bald,goodbye
+ich mag pizza,other
+das wetter ist schön,other
+was gibt es zum essen,other
+ich hab hunger,other
+mein hund heißt bello,other
+fußball ist toll,other
+morgen ist montag,other
+ich höre musik,other
+blau ist meine lieblingsfarbe,other
+banane,other
+asdf,other
+ich bin müde,other
+kennst du minecraft,other
+heute ist ein guter tag,other
+ich trinke kaffee,other
+das ist ein satz,other
+wie spät ist es,other
+regen,other
+ich muss hausaufgaben machen,other
+katzen sind süß,other

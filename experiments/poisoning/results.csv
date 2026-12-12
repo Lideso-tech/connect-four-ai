@@ -1,0 +1,5 @@
+condition,games,move_accuracy,score_vs_minimax2,edge_preference
+base (solver labels only),0,0.4278,0.1071,-0.0157
++ clean human games,150,0.4411,0.0,-0.2907
++ clean + poisoned games,450,0.42,0.0357,0.7551
+"+ poisoned games, filtered (defense)",252,0.4311,0.0,0.2987

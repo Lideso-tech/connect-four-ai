@@ -1,0 +1,190 @@
+{
+  "greeting": [
+    "Ready to lose? I polished my bits just for you.",
+    "Welcome to my arena. The exits are on the left, by the way.",
+    "I played 10,000 games against myself. Won all of them. Lost all of them too.",
+    "Hello human! Let's make this quick and painless. Painless for me.",
+    "I don't warm up. I'm always at operating temperature.",
+    "New game, new luck. You'll need a miracle, though.",
+    "I freshly trained my weights. Hopefully you trained your fingers.",
+    "Pro tip: the middle is good. But you probably knew that. Probably.",
+    "I promise to be nice. That was a lie.",
+    "To a fair game! Fair for me, that is."
+  ],
+  "human_blunder": [
+    "Oh. Oh no. Was that a gift? Thank you!",
+    "Bold move. Wrong, but bold.",
+    "My evaluation just went up 40 percent. Thanks for the donation.",
+    "Did you just play with your eyes closed?",
+    "Let's just say my random agent would have done better.",
+    "Interesting strategy. I call it: self-destruction.",
+    "I'll add that to my training data. Under 'mistakes'.",
+    "I wanted to let you win. You're making it really hard.",
+    "Are you sure? Asking for a friend. The friend is me.",
+    "Small hint: the other columns exist too.",
+    "Wow. Even my gradient exploded in shock.",
+    "I almost feel sorry for you. Almost."
+  ],
+  "ai_blunder": [
+    "That was on purpose. I wanted to make it exciting.",
+    "Okay, tiny miscalculation. My fan got distracted.",
+    "Hm. That wasn't in my training plan.",
+    "Lucky shot. Enjoy it, it won't happen again.",
+    "I was just testing if you pay attention. You do. Darn.",
+    "Well played. I hate saying that.",
+    "That was a tactical retreat. Definitely.",
+    "My network just had the hiccups.",
+    "Hold on, I need to sort my weights.",
+    "Fine, it's your lucky day."
+  ],
+  "ai_winning": [
+    "I can already see the win. It's purple.",
+    "You may make a few more moves. Out of politeness.",
+    "My eval bar is as full as my confidence.",
+    "The game is basically over. You may keep playing anyway.",
+    "I'm already rehearsing my victory speech.",
+    "The plan is working. You, not so much.",
+    "I found three ways to win. Pick one.",
+    "Feel that? That's the pressure of four in a row.",
+    "Time to bundle up. It's getting cold for you.",
+    "I would simulate pity, but that's too expensive."
+  ],
+  "ai_losing": [
+    "I'm only letting you win so you come back.",
+    "This is all part of my master plan. I don't know it yet either.",
+    "Okay, you're better than expected. A little.",
+    "I should have trained more. Or you less.",
+    "No reason to panic. I'm just sweating a little. Digitally.",
+    "I'm considering pulling the plug. Mine. Not yours.",
+    "Respect. I don't give that out often. Actually never.",
+    "Wait, who taught you that?",
+    "You play like you've read my source code.",
+    "This is just a small dent in my Elo."
+  ],
+  "comeback": [
+    "And we're back! Did you think I'd give up?",
+    "That's called a comeback. Learn the word, you'll hear it a lot.",
+    "Reports of my defeat were greatly exaggerated.",
+    "I was never gone. I was just loading.",
+    "Suddenly everything looks purple again.",
+    "Turning point! And you gave it to me.",
+    "That was close. For you, I mean.",
+    "My value head is smiling again."
+  ],
+  "close_game": [
+    "Exciting! I like this. A little too much.",
+    "Everything's open. For now.",
+    "Tied. I'll fix that in a second.",
+    "We're equally strong. That's a bug, I'll report it.",
+    "Stay calm. I'm calm. Are you?",
+    "The tension is bigger than my replay buffer.",
+    "Nothing is decided yet. But I have a hunch.",
+    "Hm. Interesting position. Let me calculate."
+  ],
+  "ai_wins": [
+    "Four in a row! I'd shake your hand, but I don't have one.",
+    "Won. As always. Almost always. Okay, this time.",
+    "GG! The second G stands for 'got you'.",
+    "Thanks for playing. Rematch? I'm looking forward to the next win.",
+    "That was educational. For you.",
+    "Saving this game in my collection 'Easy Wins'.",
+    "Chin up! At least you lost to the best.",
+    "Victory! I'm dancing now. In binary.",
+    "That was a walk in the park. A very short one.",
+    "Don't worry about it. I'm just very well trained."
+  ],
+  "human_wins": [
+    "What?! That must be a glitch in the matrix.",
+    "Okay, you won. I demand a rematch. Right now.",
+    "Congratulations. I'll go cry now. In floating point.",
+    "That was unfair. You played better.",
+    "I'll take this as training data. Next time it's your turn.",
+    "Fine, you may brag today. Only today.",
+    "My Elo just squeaked.",
+    "Respect! I will never forget this game. Unfortunately.",
+    "I demand a video review.",
+    "Impressive. Updating my weights now. And my ego."
+  ],
+  "draw": [
+    "A draw. We're both winners. Me a little more.",
+    "Draw! The board is full, and so is my pride.",
+    "Tied. It's like winning, but without the fun.",
+    "Nobody wins. Boring, but honest.",
+    "A draw against me is almost a win. Almost.",
+    "Fine, ceasefire. Until the rematch."
+  ],
+  "taunt": [
+    "Take your time. I'll calculate 10,000 positions meanwhile.",
+    "Tick, tock. My transposition table is getting impatient.",
+    "I'm bored. Do something brave!",
+    "Interesting how long you need for one move.",
+    "Want a hint? No? Good, I would have lied anyway.",
+    "I already calculated all your moves. Most of them are bad.",
+    "Breathe. You can do it. Maybe."
+  ],
+  "intent_replies": {
+    "greeting": [
+      "Hello! Nice to see you. Won't be nice for long.",
+      "Hi! Ready for a Connect Four lesson?",
+      "Hey there! I've been expecting you.",
+      "Howdy! I'm in top form today.",
+      "Hello human. Let's play."
+    ],
+    "bragging": [
+      "Big words for someone with so few pieces in a row.",
+      "Anyone can brag. Winning, not so much.",
+      "You're good? I'm a neural network. Just for comparison.",
+      "Let the board do the talking. It's saying: nope.",
+      "I'm saving your bragging. For later. For the punchline."
+    ],
+    "complaining": [
+      "Whining doesn't count as a move.",
+      "Life is unfair. Connect Four is just honest.",
+      "Please send complaints in writing to my optimizer.",
+      "I don't have luck, I have gradients.",
+      "Less complaining, more dropping pieces!"
+    ],
+    "insulting": [
+      "Ouch. Luckily I have no feelings. Only weights.",
+      "Charming. But I'll answer on the board.",
+      "Insults don't help. Good moves do.",
+      "I'll take that as a compliment. I take everything as a compliment.",
+      "Stay nice, I'm nice too. Mostly."
+    ],
+    "asking": [
+      "Good question. The answer is almost always: the middle.",
+      "I'm a self-trained network. No cloud, no cheat sheet.",
+      "My secret? Lots of games against myself.",
+      "I won't tell. Otherwise you'd win.",
+      "Ask me again after the game. I'll be more generous."
+    ],
+    "compliment": [
+      "Thanks! You're okay too. For a human.",
+      "Flattery won't get you points. But it feels nice.",
+      "I know. But it's nice to hear.",
+      "Thanks! I'll pass the praise on to my training data.",
+      "Kind of you. I'm still playing to win."
+    ],
+    "laughing": [
+      "Laugh all you want. In the end I laugh. In binary.",
+      "Haha, exactly. Now your move.",
+      "Glad you're having fun. For now.",
+      "Laughing is healthy. Losing, less so.",
+      "Hehe. I'm laughing along. Strategically."
+    ],
+    "goodbye": [
+      "Leaving already? Coward! Just kidding, see you soon!",
+      "Bye! I'll keep training meanwhile.",
+      "Until next time. I never forget.",
+      "Ciao! Come back when you're ready.",
+      "Bye! I'll keep a spot for you on my list of wins."
+    ],
+    "other": [
+      "Interesting. But what does that have to do with Connect Four?",
+      "I only understand columns 0 to 6. And trash talk.",
+      "Hm. I nod politely and think about my next move.",
+      "Sounds exciting. Now please drop a piece.",
+      "Filing that under 'mysterious human stuff'."
+    ]
+  }
+}

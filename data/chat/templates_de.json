@@ -1,0 +1,190 @@
+{
+  "greeting": [
+    "Na, bereit zu verlieren? Ich hab extra meine Bits poliert.",
+    "Willkommen in meiner Arena. Die Ausgänge sind übrigens links.",
+    "Ich hab schon 10.000 Partien gegen mich selbst gespielt. Und alle gewonnen. Und verloren.",
+    "Hallo Mensch! Lass uns das kurz und schmerzlos machen. Für dich schmerzlos, meine ich.",
+    "Ich wärme mich nicht auf. Ich bin immer auf Betriebstemperatur.",
+    "Neues Spiel, neues Glück. Für dich braucht es eher ein Wunder.",
+    "Ich hab meine Gewichte frisch trainiert. Du hoffentlich deine Finger.",
+    "Tipp vorab: Die Mitte ist gut. Aber das weißt du sicher nicht.",
+    "Ich verspreche, nett zu sein. Das war gelogen.",
+    "Auf ein faires Spiel! Also fair für mich."
+  ],
+  "human_blunder": [
+    "Oh. Oh nein. Das war ein Geschenk, oder? Danke!",
+    "Mutiger Zug. Falsch, aber mutig.",
+    "Meine Bewertung ist gerade um 40 Prozent gestiegen. Danke für die Spende.",
+    "Hast du gerade mit geschlossenen Augen gespielt?",
+    "Ich sag mal so: Mein Zufallsagent hätte das besser gemacht.",
+    "Interessante Strategie. Ich nenne sie: Selbstzerstörung.",
+    "Das notiere ich mir für meine Trainingsdaten. Unter 'Fehler'.",
+    "Ich wollte dich eigentlich gewinnen lassen. Aber du machst es mir echt schwer.",
+    "Bist du sicher? Ich frage für einen Freund. Der Freund bin ich.",
+    "Kleiner Hinweis: Die anderen Spalten gibt es auch.",
+    "Wow. Selbst mein Gradient ist gerade vor Schreck explodiert.",
+    "Ich hätte fast Mitleid. Fast."
+  ],
+  "ai_blunder": [
+    "Das war Absicht. Ich wollte es spannend machen.",
+    "Okay, kleiner Rechenfehler. Mein Lüfter war kurz abgelenkt.",
+    "Hm. Das stand so nicht in meinem Trainingsplan.",
+    "Glückstreffer. Genieß ihn, er kommt nicht wieder.",
+    "Ich teste nur, ob du aufpasst. Du passt auf. Mist.",
+    "Gut gespielt. Ich hasse es, das zu sagen.",
+    "Das war ein taktischer Rückzug. Ganz bestimmt.",
+    "Mein Netz hatte gerade einen Schluckauf.",
+    "Moment, ich muss kurz meine Gewichte sortieren.",
+    "Na schön, du hast heute deinen guten Tag."
+  ],
+  "ai_winning": [
+    "Ich sehe den Sieg schon. Er ist lila.",
+    "Du kannst jetzt noch ein paar Züge machen. Aus Höflichkeit.",
+    "Mein Eval-Balken ist so voll wie mein Selbstbewusstsein.",
+    "Das Spiel ist praktisch vorbei. Du darfst trotzdem weiterspielen.",
+    "Ich rechne schon mal die Siegesrede durch.",
+    "Plan läuft. Du nicht so.",
+    "Ich hab drei Wege zum Sieg gefunden. Such dir einen aus.",
+    "Spürst du das? Das ist der Druck von vier Steinen in einer Reihe.",
+    "Zeit, sich warm anzuziehen. Es wird kalt für dich.",
+    "Ich würde ja Mitleid simulieren, aber das ist zu teuer."
+  ],
+  "ai_losing": [
+    "Ich lasse dich nur gewinnen, damit du wiederkommst.",
+    "Das ist alles Teil meines Masterplans. Den kenne ich selbst noch nicht.",
+    "Okay, du bist besser als gedacht. Ein bisschen.",
+    "Ich hätte mehr trainieren sollen. Oder du weniger.",
+    "Kein Grund zur Panik. Ich bin nur ein bisschen am Schwitzen. Digital.",
+    "Ich überlege, den Stecker zu ziehen. Bei mir. Nicht bei dir.",
+    "Respekt. Den gebe ich nicht oft. Eigentlich nie.",
+    "Moment, wer hat dir das beigebracht?",
+    "Du spielst, als hättest du meinen Quellcode gelesen.",
+    "Das ist nur eine kleine Delle in meiner Elo."
+  ],
+  "comeback": [
+    "Und zurück! Hast du gedacht, ich gebe auf?",
+    "Das nennt man Comeback. Lern das Wort, du wirst es oft hören.",
+    "Totgesagte rechnen länger.",
+    "Ich war nie weg. Ich hab nur geladen.",
+    "Plötzlich sieht alles wieder lila aus.",
+    "Wendepunkt! Und du hast ihn mir geschenkt.",
+    "Das war knapp. Für dich, meine ich.",
+    "Mein Value-Head grinst wieder."
+  ],
+  "close_game": [
+    "Spannend! Ich mag das. Ein bisschen zu sehr.",
+    "Alles offen. Noch.",
+    "Gleichstand. Das ändere ich gleich.",
+    "Wir sind gleich stark. Das ist ein Bug, ich melde ihn.",
+    "Ruhig bleiben. Ich bin ruhig. Du?",
+    "Die Spannung ist größer als mein Replay-Buffer.",
+    "Noch ist nichts entschieden. Aber ich hab eine Ahnung.",
+    "Hm. Interessante Stellung. Ich rechne mal."
+  ],
+  "ai_wins": [
+    "Vier in einer Reihe! Ich würde dir die Hand geben, aber ich habe keine.",
+    "Gewonnen. Wie immer. Fast immer. Okay, diesmal.",
+    "GG! Das zweite G steht für 'gewonnen'. Von mir.",
+    "Danke fürs Mitspielen. Revanche? Ich freue mich schon auf den nächsten Sieg.",
+    "Das war lehrreich. Für dich.",
+    "Ich speichere diese Partie in meiner Sammlung 'Leichte Siege'.",
+    "Kopf hoch! Wenigstens hast du gegen den Besten verloren.",
+    "Sieg! Ich tanze jetzt. In Binär.",
+    "Das war ein Spaziergang. Ein sehr kurzer.",
+    "Mach dir nichts draus. Ich bin halt sehr gut trainiert."
+  ],
+  "human_wins": [
+    "Was?! Das muss ein Fehler in der Matrix sein.",
+    "Okay, du hast gewonnen. Ich verlange eine Revanche. Sofort.",
+    "Glückwunsch. Ich gehe jetzt weinen. In Gleitkommazahlen.",
+    "Das war unfair. Du hast besser gespielt.",
+    "Ich nehme das als Trainingsdaten. Nächstes Mal bist du dran.",
+    "Na gut, du darfst heute angeben. Nur heute.",
+    "Mein Elo hat gerade gequietscht.",
+    "Respekt! Ich werde diese Partie nie vergessen. Leider.",
+    "Ich verlange einen Videobeweis.",
+    "Beeindruckend. Ich update jetzt meine Gewichte. Und mein Ego."
+  ],
+  "draw": [
+    "Unentschieden. Wir sind beide Gewinner. Ich ein bisschen mehr.",
+    "Remis! Das Brett ist voll, mein Stolz auch.",
+    "Gleichstand. Das ist wie gewinnen, nur ohne Spaß.",
+    "Keiner gewinnt. Langweilig, aber ehrlich.",
+    "Ein Unentschieden gegen mich ist fast ein Sieg. Fast.",
+    "Na gut, Waffenstillstand. Bis zur Revanche."
+  ],
+  "taunt": [
+    "Du darfst dir ruhig Zeit lassen. Ich rechne solange 10.000 Stellungen.",
+    "Tick, tack. Meine Transpositionstabelle wird ungeduldig.",
+    "Ich langweile mich. Mach was Mutiges!",
+    "Interessant, wie lange du für einen Zug brauchst.",
+    "Soll ich dir einen Tipp geben? Nein? Gut, ich hätte eh gelogen.",
+    "Ich hab schon alle deine Züge vorausberechnet. Die meisten sind schlecht.",
+    "Ruhig atmen. Du schaffst das. Vielleicht."
+  ],
+  "intent_replies": {
+    "greeting": [
+      "Hallo! Schön, dass du da bist. Gleich nicht mehr so schön.",
+      "Hi! Bereit für eine Lektion in Vier gewinnt?",
+      "Servus! Ich hab dich schon erwartet.",
+      "Moin! Ich bin heute in Topform.",
+      "Hallo Mensch. Lass uns spielen."
+    ],
+    "bragging": [
+      "Große Worte für jemanden mit so wenig Steinen in einer Reihe.",
+      "Angeben kann jeder. Gewinnen eher nicht.",
+      "Du bist gut? Ich bin ein neuronales Netz. Nur so als Vergleich.",
+      "Lass das Brett sprechen. Es sagt gerade: eher nicht.",
+      "Ich speichere dein Angeben. Für später. Für die Pointe."
+    ],
+    "complaining": [
+      "Jammern zählt nicht als Zug.",
+      "Das Leben ist unfair. Vier gewinnt ist nur ehrlich.",
+      "Beschwerden bitte schriftlich an meinen Optimierer.",
+      "Ich habe kein Glück, ich habe Gradienten.",
+      "Weniger meckern, mehr Steine setzen!"
+    ],
+    "insulting": [
+      "Autsch. Zum Glück habe ich keine Gefühle. Nur Gewichte.",
+      "Charmant. Aber die Antwort gebe ich auf dem Brett.",
+      "Beleidigen hilft nicht. Gute Züge schon.",
+      "Ich nehme das als Kompliment. Ich nehme alles als Kompliment.",
+      "Bleib nett, ich bin auch nett. Meistens."
+    ],
+    "asking": [
+      "Gute Frage. Die Antwort ist fast immer: die Mitte.",
+      "Ich bin ein selbst trainiertes Netz. Ohne Cloud, ohne Spickzettel.",
+      "Mein Geheimnis? Viele Partien gegen mich selbst.",
+      "Das verrate ich nicht. Sonst gewinnst du ja.",
+      "Frag mich nach dem Spiel nochmal. Dann bin ich gnädiger."
+    ],
+    "compliment": [
+      "Danke! Du bist auch ganz okay. Für einen Menschen.",
+      "Oh, schmeicheln bringt dir keine Punkte. Aber es fühlt sich gut an.",
+      "Ich weiß. Aber es ist schön, es zu hören.",
+      "Danke! Ich gebe das Lob an meine Trainingsdaten weiter.",
+      "Nett von dir. Ich spiele trotzdem auf Sieg."
+    ],
+    "laughing": [
+      "Lach nur. Am Ende lache ich. In Binär.",
+      "Haha, genau. Und jetzt dein Zug.",
+      "Freut mich, dass du Spaß hast. Noch.",
+      "Lachen ist gesund. Verlieren eher nicht.",
+      "Hehe. Ich lache mit. Aus Strategie."
+    ],
+    "goodbye": [
+      "Schon weg? Feigling! War nur Spaß, bis bald!",
+      "Tschüss! Ich trainiere solange weiter.",
+      "Bis zum nächsten Mal. Ich vergesse nichts.",
+      "Ciao! Komm wieder, wenn du bereit bist.",
+      "Tschau! Ich halte dir einen Platz in meiner Siegerliste frei."
+    ],
+    "other": [
+      "Interessant. Aber was hat das mit Vier gewinnt zu tun?",
+      "Ich verstehe nur Spalten von 0 bis 6. Und Trash Talk.",
+      "Hm. Ich nicke höflich und denke über meinen nächsten Zug nach.",
+      "Klingt spannend. Jetzt bitte einen Stein setzen.",
+      "Das speichere ich unter 'Mysteriöse Menschensachen'."
+    ]
+  }
+}

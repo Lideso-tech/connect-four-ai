@@ -1,0 +1,7 @@
+{
+  "name": "dqn_gamma",
+  "trainer": "numpy_dqn",
+  "metric": "score_minimax2",
+  "base": {"episodes": 2000, "eval_every": 250, "eval_games": 20},
+  "grid": {"gamma": [0.9, 0.98, 1.0]}
+}

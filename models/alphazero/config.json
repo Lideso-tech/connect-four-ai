@@ -1,0 +1,20 @@
+{
+  "generations": 27,
+  "games_per_generation": 50,
+  "simulations": 50,
+  "channels": 64,
+  "blocks": 4,
+  "batch_size": 128,
+  "epochs_per_generation": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "window_generations": 4,
+  "temperature_moves": 8,
+  "c_puct": 1.5,
+  "dirichlet_alpha": 1.0,
+  "dirichlet_epsilon": 0.25,
+  "eval_games": 28,
+  "eval_simulations": 32,
+  "seed": 0,
+  "device": null
+}

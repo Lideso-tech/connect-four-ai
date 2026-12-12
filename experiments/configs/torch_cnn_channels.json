@@ -1,0 +1,7 @@
+{
+  "name": "torch_cnn_channels",
+  "trainer": "torch_cnn",
+  "metric": "val_move_accuracy",
+  "base": {"epochs": 20},
+  "grid": {"channels": [16, 32, 64], "conv_layers": [2, 4]}
+}

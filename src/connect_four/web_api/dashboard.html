@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>connect-four-ai · live training</title>
+<style>
+  :root { --bg: #14102a; --panel: #1f1940; --text: #ece9ff; --muted: #a59fd0; --a: #8b5cf6; --b: #38bdf8; --c: #f472b6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 20px 28px; display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 22px; }
+  #status { color: var(--muted); font-size: 14px; }
+  #runs { display: flex; gap: 8px; padding: 0 28px; flex-wrap: wrap; }
+  #runs button { background: var(--panel); color: var(--text); border: 1px solid #3b3270; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  #runs button.active { background: var(--a); border-color: var(--a); }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 18px; padding: 20px 28px; }
+  .card { background: var(--panel); border-radius: 14px; padding: 16px; }
+  .card h2 { margin: 0 0 8px; font-size: 15px; color: var(--muted); font-weight: 600; }
+  canvas { width: 100%; height: 220px; display: block; }
+  .latest { font-variant-numeric: tabular-nums; font-size: 13px; color: var(--muted); margin-top: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Live training dashboard</h1>
+  <span id="status">connecting…</span>
+</header>
+<div id="runs"></div>
+<main id="charts"></main>
+<script>
+const COLORS = ["#8b5cf6", "#38bdf8", "#f472b6", "#a3e635"];
+const SKIP = new Set(["run", "time", "generation", "episode", "epoch", "step", "version"]);
+const data = {};
+let current = null;
+
+function xKey(row) {
+  for (const key of ["generation", "episode", "epoch", "step", "version"]) if (key in row) return key;
+  return null;
+}
+
+function add(rows) {
+  for (const row of rows) {
+    const run = row.run || "run";
+    (data[run] = data[run] || []).push(row);
+  }
+  if (!current || !data[current]) current = Object.keys(data).pop() || null;
+  renderRuns();
+  renderCharts();
+}
+
+function renderRuns() {
+  const box = document.getElementById("runs");
+  box.innerHTML = "";
+  for (const run of Object.keys(data)) {
+    const button = document.createElement("button");
+    button.textContent = run + " (" + data[run].length + ")";
+    button.className = run === current ? "active" : "";
+    button.onclick = () => { current = run; renderRuns(); renderCharts(); };
+    box.appendChild(button);
+  }
+}
+
+function metrics(rows) {
+  const keys = [];
+  for (const row of rows) for (const [key, value] of Object.entries(row)) {
+    if (!SKIP.has(key) && typeof value === "number" && !keys.includes(key)) keys.push(key);
+  }
+  return keys;
+}
+
+function draw(canvas, rows, key, color) {
+  const ratio = window.devicePixelRatio || 1;
+  const width = canvas.clientWidth, height = canvas.clientHeight;
+  canvas.width = width * ratio; canvas.height = height * ratio;
+  const ctx = canvas.getContext("2d");
+  ctx.scale(ratio, ratio);
+  const xk = xKey(rows[0] || {});
+  const points = rows.map((r, i) => [xk ? r[xk] : i, r[key]]).filter((p) => typeof p[1] === "number");
+  if (!points.length) return;
+  const xs = points.map((p) => p[0]), ys = points.map((p) => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pad = 34;
+  const sx = (x) => pad + (x1 === x0 ? 0.5 : (x - x0) / (x1 - x0)) * (width - pad - 10);
+  const sy = (y) => height - 22 - (y1 === y0 ? 0.5 : (y - y0) / (y1 - y0)) * (height - 34);
+  ctx.strokeStyle = "#3b3270"; ctx.fillStyle = "#a59fd0"; ctx.font = "11px system-ui";
+  for (let i = 0; i <= 3; i++) {
+    const y = y0 + (y1 - y0) * i / 3;
+    ctx.beginPath(); ctx.moveTo(pad, sy(y)); ctx.lineTo(width - 10, sy(y)); ctx.stroke();
+    ctx.fillText(Number(y.toPrecision(3)), 2, sy(y) + 4);
+  }
+  ctx.fillText(xk || "row", width - 60, height - 4);
+  ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.beginPath();
+  points.forEach(([x, y], i) => (i ? ctx.lineTo(sx(x), sy(y)) : ctx.moveTo(sx(x), sy(y))));
+  ctx.stroke();
+}
+
+function renderCharts() {
+  const main = document.getElementById("charts");
+  main.innerHTML = "";
+  if (!current) return;
+  const rows = data[current];
+  metrics(rows).forEach((key, index) => {
+    const card = document.createElement("div");
+    card.className = "card";
+    const last = rows.filter((r) => typeof r[key] === "number").pop();
+    card.innerHTML = "<h2>" + key + "</h2><canvas></canvas><div class='latest'>latest: " + (last ? last[key] : "-") + "</div>";
+    main.appendChild(card);
+    draw(card.querySelector("canvas"), rows, key, COLORS[index % COLORS.length]);
+  });
+}
+
+function connect() {
+  const protocol = location.protocol === "https:" ? "wss://" : "ws://";
+  const socket = new WebSocket(protocol + location.host + "/ws");
+  const status = document.getElementById("status");
+  socket.onopen = () => (status.textContent = "live");
+  socket.onmessage = (event) => {
+    const message = JSON.parse(event.data);
+    if (message.type === "history") for (const key of Object.keys(data)) delete data[key];
+    add(message.rows || []);
+    status.textContent = "live · last update " + new Date().toLocaleTimeString();
+  };
+  socket.onclose = () => { status.textContent = "disconnected, retrying…"; setTimeout(connect, 2000); };
+}
+
+window.addEventListener("resize", renderCharts);
+connect();
+</script>
+</body>
+</html>

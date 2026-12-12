@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.venv-*/
+runs/
+data/human_games/*.json
+data/labels/
+experiments/**/runs/
+web/models/*.tmp
+*.sqlite3
+vision_calibration.json
+data/profile.json
+data/replays/
+data/leaderboard/
+models/distributed/
+models/alphazero/gen_*.pt
+!models/alphazero/gen_000.pt
+!models/alphazero/gen_005.pt
+!models/alphazero/gen_010.pt
+!models/alphazero/gen_015.pt
+!models/alphazero/gen_020.pt
+!models/alphazero/gen_025.pt
+!models/alphazero/gen_030.pt
+!models/alphazero/gen_035.pt
+!models/alphazero/gen_039.pt
+src/*.egg-info/
